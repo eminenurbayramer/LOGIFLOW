@@ -141,3 +141,11 @@ Software Persona Eğitim Programı - 2026
 ### Arama ve Filtreleme
 
 ![Search and Filter](screenshots/04-search-filter.jpeg)
+## 12. Canlı Uygulama
+
+LOGIFLOW uygulaması Netlify platformunda başarıyla yayınlanmıştır.
+
+- Canlı uygulama: https://logiflow-xeet.netlify.app
+- GitHub: https://github.com/eminenurbayramer/LOGIFLOW
+
+Canlı ortamda gerçekleştirilen 8 fonksiyonel test başarıyla tamamlanmıştır.
